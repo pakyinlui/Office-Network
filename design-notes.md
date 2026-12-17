@@ -6,7 +6,7 @@ These notes explain why I built the network the way I did. The README has the to
 
 I want to work in network and IT support. Most support work starts with "something stopped working", so I wanted a network I could break on purpose and then diagnose and fix, with a record of how I did it.
 
-The starting point was a lab from my university networking unit: a small office with three VLANs, three gateway routers and an edge router. I rebuilt it to make sure I understood each part, then extended it in this project. The lab files and answers are not published here. The addressing plan, the services, the ACL, the faults and these write-ups are my own.
+The starting point was a lab from my university networking unit: a small office with three VLANs, three gateway routers and an edge router. I rebuilt it to make sure I understood each part, then extended it in this project. The lab files and answers are not published here. I built, configured and tested everything in this repository myself. I planned and wrote it up with help from an AI assistant (see the README).
 
 ## What I added and why
 

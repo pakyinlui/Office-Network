@@ -186,4 +186,9 @@ VLANs and 802.1Q trunking, router-on-a-stick, HSRP, RIPv2, DHCP and relay, DNS, 
 3. Repeat the checks in the Test evidence section and compare with the screenshots.
 
 ## Background
-This project started from a Monash University networking lab (FIT3165) that built a VLAN office with redundant gateways. The lab files and answers are not included here. Everything in this repository (addressing plan, DHCP, DNS, ACL, fault scenarios and documentation) is my own work built on that starting topology.
+This project started from a Monash University networking lab (FIT3165) that built a VLAN office with redundant gateways. The lab files and answers are not included here. The configuration, testing, fault scenarios and screenshots in this repository come from my own build of the network on top of that starting topology.
+
+## How I used AI
+I used Claude, an AI assistant, during this project. It helped me plan the phases, suggested the addressing plan and ACL rule order, explained concepts when I was stuck, and reviewed command output I pasted. It also helped draft the README, design notes and fault log, which I edited to match what I built and saw.
+
+I built and tested the network myself in Packet Tracer: all configuration, the five injected faults, the diagnosis, and every screenshot here come from my own network.
